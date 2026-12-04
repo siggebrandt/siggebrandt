@@ -9,7 +9,7 @@ Focused on fullstack development and interactive web experiences.
 
 ### Currently
 
-- Building [StadiumSoundscape](https://github.com/siggebrandt/StadiumSoundscape) and [csn-fribelopp-tracker](https://github.com/siggebrandt/csn-fribelopp-tracker)
+- Building [StadiumSoundscape](https://github.com/siggebrandt/StadiumSoundscape), [csn-fribelopp-tracker](https://github.com/siggebrandt/csn-fribelopp-tracker) and [PolyCraft_1.0.0.25](https://github.com/siggebrandt/PolyCraft_1.0.0.25)
 - Studying Architecture and Design Patterns
 - Diving deeper into React and SQL
 
